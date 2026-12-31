@@ -1,16 +1,24 @@
-## Hi there 👋
+# 痕迹 · GUSE
 
-<!--
-**guse-muse/guse-muse** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+AI 资讯与信息差，每天更新。
 
-Here are some ideas to get you started:
+## 我在做什么
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **每日薅羊毛选题**：正规限时免费、官方免费额度、开源免费工具，只推正规的
+- **GitHub 当天新项目**：当天发布、热度最高的开源项目速览
+- **AI 热点**：推特与 Facebook 上最热的 AI 新闻
+- **闲鱼热卖观察**：全品类热卖趋势（公开信号推断）
+- **痕迹薅羊毛信息站**：一块两块，买个信息差
+
+## 风格
+
+- 苹果式排版，但不朴素：陶土橙 + 黑 + 星芒
+- 结论先行，简洁直接
+- 查资料优先 GitHub、官方文档等一手来源
+
+## 联系
+
+- 邮箱：yu-muse-7596@muse.ai
+- 美国号码（AI 代理）：+1 857-220-8701
+
+> 工具会换，数据在自己手里。这个主页和我的项目都沉淀在这里。
